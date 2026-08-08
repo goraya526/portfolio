@@ -3,25 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Muhammad Bilal Goraya - Portfolio</title>
+    <title>Muhammad Bilal Goraya - Engineering Portfolio</title>
     <style>
         body {
-            background-color: #F8F9FA;
-            color: #1A1B1E;
+            background-color: #1A1B1E; /* Dark theme for engineering vibe */
+            color: #F8F9FA;
             font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        header {
             text-align: center;
-            margin-top: 20%;
+            padding: 100px 20px;
+            border-bottom: 1px solid #333;
         }
         h1 {
-            font-family: 'Roboto Mono', monospace;
-            color: #0366D6;
+            font-family: 'Courier New', monospace;
+            color: #0366D6; /* Accent color */
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+        .case-study {
+            background: #25262A;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #0366D6;
+        }
+        .case-study h2 {
+            margin-top: 0;
+        }
+        a.button {
+            display: inline-block;
+            background: #0366D6;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 40px;
+            border-top: 1px solid #333;
+            margin-top: 40px;
         }
     </style>
 </head>
 <body>
-    <h1>&lt; MBG /&gt;</h1>
-    <h2>Muhammad Bilal Goraya</h2>
-    <p>I engineer machine learning pipelines and IoT hardware systems that process raw, real-world data into reliable technical solutions.</p>
-    <p><em>[Full Portfolio Coming Soon]</em></p>
+
+    <header>
+        <h1>&lt; MBG /&gt;</h1>
+        <h2>Muhammad Bilal Goraya</h2>
+        <p>I engineer machine learning pipelines and IoT hardware systems that process raw, real-world data into reliable technical solutions.</p>
+        <a href="#cases" class="button">View My Work</a>
+    </header>
+
+    <div class="container" id="cases">
+        
+        <!-- Case Study 1 -->
+        <div class="case-study">
+            <h2>Machine Learning Content Classification Pipeline</h2>
+            <p><strong>The Problem:</strong> Processing and classifying large datasets efficiently required a structured ML pipeline.</p>
+            <p><strong>The Build:</strong> I engineered a data classification pipeline using Python and Pandas, focusing on high F1-score execution. The architecture handles raw data ingestion, proxy definitions, and outputs reliable classification metrics.</p>
+            <p><em>[Screenshot of Terminal/Colab Output reserved here]</em></p>
+        </div>
+
+        <!-- Case Study 2 -->
+        <div class="case-study">
+            <h2>Real-Time ESP32 IoT Sensor Dashboard</h2>
+            <p><strong>The Problem:</strong> Needed a physical hardware system to fetch, process, and display live telemetry data.</p>
+            <p><strong>The Build:</strong> Configured and wired an ESP32 microcontroller with gas and dust sensors. Programmed the C++ logic to transmit live sensor data to a Blynk dashboard for real-time monitoring.</p>
+            <p><em>[Hardware Breadboard Photo reserved here]</em></p>
+        </div>
+
+    </div>
+
+    <footer>
+        <h2>Let's discuss your data architecture or hardware integration needs.</h2>
+        <p>Currently focused on graduation studies at FAST University, Lahore.</p>
+        <a href="mailto:your.email@example.com" class="button">Contact Me</a>
+    </footer>
+
 </body>
 </html>
