@@ -6,7 +6,7 @@
     <title>Muhammad Bilal Goraya - Engineering Portfolio</title>
     <style>
         body {
-            background-color: #1A1B1E; /* Dark theme for engineering vibe */
+            background-color: #1A1B1E;
             color: #F8F9FA;
             font-family: 'Inter', sans-serif;
             line-height: 1.6;
@@ -15,12 +15,12 @@
         }
         header {
             text-align: center;
-            padding: 100px 20px;
+            padding: 80px 20px;
             border-bottom: 1px solid #333;
         }
         h1 {
             font-family: 'Courier New', monospace;
-            color: #0366D6; /* Accent color */
+            color: #0366D6;
         }
         .container {
             max-width: 800px;
@@ -34,17 +34,18 @@
             margin-bottom: 30px;
             border-left: 4px solid #0366D6;
         }
-        .case-study h2 {
-            margin-top: 0;
-        }
         a.button {
             display: inline-block;
             background: #0366D6;
             color: #fff;
-            padding: 10px 20px;
+            padding: 10px 15px;
             text-decoration: none;
             border-radius: 5px;
             font-weight: bold;
+            margin: 5px;
+        }
+        .links-bar {
+            margin-top: 20px;
         }
         footer {
             text-align: center;
@@ -60,27 +61,28 @@
         <h1>&lt; MBG /&gt;</h1>
         <h2>Muhammad Bilal Goraya</h2>
         <p>I engineer machine learning pipelines and IoT hardware systems that process raw, real-world data into reliable technical solutions.</p>
-        <a href="#cases" class="button">View My Work</a>
+        
+        <!-- Yahan tumhare saare zaroori links aagaye -->
+        <div class="links-bar">
+            <a href="https://linkedin.com/in/yourprofile" target="_blank" class="button">LinkedIn</a>
+            <a href="https://github.com/goraya526" target="_blank" class="button">GitHub</a>
+            <a href="#" target="_blank" class="button">CV / Resume</a>
+            <a href="https://calendly.com/" target="_blank" class="button">Book a Meeting</a>
+        </div>
     </header>
 
     <div class="container" id="cases">
-        
-        <!-- Case Study 1 -->
         <div class="case-study">
             <h2>Machine Learning Content Classification Pipeline</h2>
             <p><strong>The Problem:</strong> Processing and classifying large datasets efficiently required a structured ML pipeline.</p>
             <p><strong>The Build:</strong> I engineered a data classification pipeline using Python and Pandas, focusing on high F1-score execution. The architecture handles raw data ingestion, proxy definitions, and outputs reliable classification metrics.</p>
-            <p><em>[Screenshot of Terminal/Colab Output reserved here]</em></p>
         </div>
 
-        <!-- Case Study 2 -->
         <div class="case-study">
             <h2>Real-Time ESP32 IoT Sensor Dashboard</h2>
             <p><strong>The Problem:</strong> Needed a physical hardware system to fetch, process, and display live telemetry data.</p>
             <p><strong>The Build:</strong> Configured and wired an ESP32 microcontroller with gas and dust sensors. Programmed the C++ logic to transmit live sensor data to a Blynk dashboard for real-time monitoring.</p>
-            <p><em>[Hardware Breadboard Photo reserved here]</em></p>
         </div>
-
     </div>
 
     <footer>
